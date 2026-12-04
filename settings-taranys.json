@@ -32,6 +32,11 @@
             "referenceAllelesPath": "taranys/CDIFFISO-Ridom-1/ref_alleles",
             "annotationFile": "taranys/CDIFFISO-Ridom-1/allele_annotation.tar.gz"
         },
+        "CDIFFISO-Ridom-1-filtered": {
+            "schemaPath": "taranys/CDIFFISO-Ridom-1-filtered/new_schema",
+            "referenceAllelesPath": "taranys/CDIFFISO-Ridom-1-filtered/ref_alleles",
+            "annotationFile": "taranys/CDIFFISO-Ridom-1-filtered/allele_annotation.tar.gz"
+        },        
 	    "SALMISO-ChewieNS-1": {
             "schemaPath": "taranys/SALMISO-ChewieNS-1/new_schema",
             "referenceAllelesPath": "taranys/SALMISO-ChewieNS-1/ref_alleles",
