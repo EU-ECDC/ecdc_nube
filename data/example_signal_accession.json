@@ -1,0 +1,20 @@
+{
+    "TEST-SAMPLE-ACCESSION-1": {
+        "sequencing_technology": [
+            "ILLUMINA"
+        ],
+        "project": "TEST_OUTPUT_PROJECT",
+        "organism": "SALMISO",
+        "experiment_list": [
+            "assembly",
+            "allele_call",
+            "qc",
+            "amrfinder"
+        ],
+        "accessions": [
+            [
+                "ENA|ERRXXXXXXXX"
+            ]
+        ]
+    }
+}

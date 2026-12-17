@@ -1,0 +1,13 @@
+{
+    "TEST-SAMPLES-SEQUENCES-1": {
+        "sequencing_technology": [
+            "ILLUMINA"
+        ],
+        "project": "TEST_OUTPUT_PROJECT",
+        "organism": "POLIISO",
+        "experiment_list": [
+            "add_to_alignment"
+        ],
+        "sequences": "/path/to/sequences.fasta"
+    }
+}

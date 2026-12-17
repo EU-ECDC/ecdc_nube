@@ -1,0 +1,23 @@
+{
+    "TEST-SAMPLE-READS-1": {
+        "sequencing_technology": [
+            "ILLUMINA"
+        ],
+        "project": "TEST_OUTPUT_PROJECT",
+        "organism": "KLEBISO",
+        "experiment_list": [
+            "assembly",
+            "allele_call",
+            "qc"
+        ],
+        "reads": [
+            [
+                "/path/to/reads_R1.fastq.gz",
+                "/path/to/reads_R2.fastq.gz"
+            ]
+        ],
+        "schemas": [
+            "IncHI1B_pNDM-MAR"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "TEST-SAMPLE-ASSEMBLY-1": {
+        "sequencing_technology": [
+            "ONT"
+        ],
+        "project": "TEST_OUTPUT_PROJECT",
+        "organism": "CAMPISO",
+        "experiment_list": [
+            "allele_call",
+            "qc",
+            "amrfinder",
+            "mlst"
+        ],
+        "assembly": "/path/to/assembly.fasta"
+    }
+}
