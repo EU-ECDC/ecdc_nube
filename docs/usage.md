@@ -1,11 +1,20 @@
 # NUBE Usage
 
-# Inroduction
+## Usage
 
+NUBE can be started with the following command:
 
+```
+nextflow run main.nf -c <path/to/your/new/config>
+```
 
+NUBE will then run continuously and look for newly created or modified signals to analyse in `data/signals/`. If running NUBE on a server, we recommend using a terminal multiplexer such as `tmux` or `screen`. This allows the pipeline to continue running even if the SSH connection is interrupted.
 
-# Signal inputs
+One signal contains all the information needed to run the analysis for one sample. It is described in detail below. Please ensure to **move the signal files** to the `data/signals/` directory rather than copying them. This is to avoid errors due to the analysis starting on partial signal files.
+
+To terminate the pipeline you can create an empty **STOP** file in the `data/signals/` directory named as `data/signals/STOP`. This will ensure NUBE terminates when all the currently running jobs have finished. You can of course also simply terminate the pipeline directly using Ctrl+c.
+
+## Signal inputs
 
 Analyses are triggered through signals in json format. NUBE constantly checks for signals appearing in `data/signals/` and triggers the appropriate analyses based on type of input data and the expected outputs, which are defined in the "experiment_list" portion of the signal. 
 
@@ -32,5 +41,3 @@ Optional fields:
 - `flags`*: Not yet supported.
 
 \* Note that these data should be specified as lists.
-
-# Running the analysis
