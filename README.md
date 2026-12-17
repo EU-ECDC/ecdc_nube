@@ -22,7 +22,7 @@ In order to run the pipeline (or parts of it) you need to install the tools used
 
 ### Create your own config file
 
-NUBE is written in nextflow, which offers high flexibility in terms of the surrounding system. As NUBE is run, it will search for nextflow configuration files in multiple locations as described in the [nextflow documentation](https://docs.seqera.io/nextflow/config#configuration-files). To setup run parameters and settings for your system, please adapt the config file as follows: 
+NUBE is written in nextflow, which offers high flexibility in terms of the surrounding system. Configuring how and where to run the analysis and which run parameters and other settings to use is done in the nextflow config files. As NUBE is run, it will search for nextflow config files in multiple locations as described in the [nextflow documentation](https://docs.seqera.io/nextflow/config#configuration-files). NUBE also uses configurations in additional config files stored in the [conf directory](XXX). As you perform the setup please adapt the config file as follows:
 - Copy the **nextflow.config** file in this repository.
 - Define process executor to use and any associated executor specific settings.
   - Each process can be executed locally on your system, in the cloud or using HPC schedulers as described in the [nextflow documentation](https://docs.seqera.io/nextflow/executor).
